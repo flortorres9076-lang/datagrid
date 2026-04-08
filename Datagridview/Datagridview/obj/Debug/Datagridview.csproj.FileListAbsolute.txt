@@ -1,0 +1,10 @@
+C:\Users\anahi\OneDrive\Desktop\Tareas\Datagridview\Datagridview\bin\Debug\Datagridview.exe.config
+C:\Users\anahi\OneDrive\Desktop\Tareas\Datagridview\Datagridview\bin\Debug\Datagridview.exe
+C:\Users\anahi\OneDrive\Desktop\Tareas\Datagridview\Datagridview\bin\Debug\Datagridview.pdb
+C:\Users\anahi\OneDrive\Desktop\Tareas\Datagridview\Datagridview\obj\Debug\Datagridview.csproj.AssemblyReference.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Datagridview\Datagridview\obj\Debug\Datagridview.form1.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Datagridview\Datagridview\obj\Debug\Datagridview.Properties.Resources.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Datagridview\Datagridview\obj\Debug\Datagridview.csproj.GenerateResource.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Datagridview\Datagridview\obj\Debug\Datagridview.csproj.CoreCompileInputs.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Datagridview\Datagridview\obj\Debug\Datagridview.exe
+C:\Users\anahi\OneDrive\Desktop\Tareas\Datagridview\Datagridview\obj\Debug\Datagridview.pdb
